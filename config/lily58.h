@@ -46,7 +46,7 @@
 #define COMBO(name, keypress, keypos) \
 combo_##name {                        \
     layers = <0 2 4>;                     \
-    timeout-ms = <50>;                \
+    timeout-ms = <150>;                \
     bindings = <keypress>;            \
     key-positions = <keypos>;         \
 };
